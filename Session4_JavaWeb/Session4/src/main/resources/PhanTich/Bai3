@@ -1,0 +1,7 @@
+Cách A: số 5 nằm trong URI Path (đường dẫn URL), vì nó là một phần trực tiếp của đường dẫn /bai3/orders/5.
+
+Cách B: số 5 nằm trong Query String (chuỗi truy vấn), vì nó được truyền dưới dạng tham số sau dấu ?, tức là /bai3/orders?id=5.
+
+Theo bài học, khi cần lấy ID của một đối tượng cụ thể như đơn hàng số 5, cách phù hợp hơn là Cách A dùng @PathVariable, vì ID này là phần định danh trực tiếp của tài nguyên trên URL, nhìn rõ ràng và đúng ngữ nghĩa hơn.
+
+Em chọn Cách A.

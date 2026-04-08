@@ -1,0 +1,5 @@
+URL: /bai4/products?category=chay&limit=10
+→ Controller nhận category, limit
+→ đưa vào ModelMap với key: category, limit, message
+→ trả về view: productList
+→ JSP hiển thị: /WEB-INF/views/productList.jsp
